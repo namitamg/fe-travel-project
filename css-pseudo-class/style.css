@@ -1,0 +1,392 @@
+body{
+    background-color: lightgray;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+/*
+ filter: brightness(30%); */
+    /* filter: contrast(180%); */
+    /* filter: grayscale(80%); */
+    /* filter: opacity(100%); */
+    /* filter: hue-rotate(70deg); */
+
+/* .img-tag{
+    height:300px;    
+    filter: blur(5px);
+}
+
+.demo{
+    width: 500px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 4px;
+    padding: 10px;
+    transform: translate(80px 90px);
+}
+
+h1::first-letter {
+    color: red;
+}
+
+::selection{
+    background-color: black;
+    color: rgb(185, 124, 11);
+}
+
+h1:hover{
+    background-color:crimson;
+    cursor: pointer;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+@media (min-width: 800px){
+.demo{
+    width: 500px;
+    background-color: red;
+    color: white;
+    border-radius: 4px;
+    padding: 10px;
+    transform: translate(80px 90px);
+}
+} */
+
+.outerbox{
+    width: 900px;
+    height: 900px;
+    background-color: white;
+    margin: 50px auto;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+
+.secondBox{
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    right: 20px;
+    bottom: 50px;
+    background-color: #e8f0f0; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.header{
+    width: 578px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: sans-serif;  
+}
+
+.para{
+    width: 578px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.img-logo{
+    width: 600px;
+    display: block;
+    margin: 40px auto;
+    border-radius: 30px;
+}
+
+.logo-img{
+    width: 100px;
+    margin-top  1px: ;
+}
+
+.img1{
+    margin: 0;
+}
+
+@media (min-width: 350px) and (max-width: 450px){
+    .outerbox{
+    width: 300px;
+    height: 900px;
+    background-color: white;
+    margin: 50px auto;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+.secondBox{
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    right: 20px;
+    bottom: 50px;
+    background-color: #e8f0f0; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.header{
+    width: 250px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: sans-serif;  
+}
+
+.para{
+    width: 250px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.img-logo{
+    width: 250px;
+    display: block;
+    margin: 40px auto;
+    border-radius: 30px;
+}
+
+.logo-img{
+    width: 100px;
+    margin-top:  1px;
+}
+
+.img1{
+    margin: 0;
+}
+}
+
+@media (min-width: 451px) and (max-width: 600px){
+    .outerbox{
+    width: 420px;
+    height: 900px;
+    background-color: white;
+    margin: 50px auto;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+.secondBox{
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    right: 20px;
+    bottom: 50px;
+    background-color: #e8f0f0; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.header{
+    width: 270px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: sans-serif;  
+}
+
+.para{
+    width: 270px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.img-logo{
+    width: 300px;
+    display: block;
+    margin: 40px auto;
+    border-radius: 30px;
+}
+
+.logo-img{
+    width: 100px;
+    margin-top:  1px;
+}
+
+.img1{
+    margin: 0;
+}
+}
+
+@media (min-width: 601px) and (max-width: 750px){
+    .outerbox{
+    width: 550px;
+    height: 900px;
+    background-color: white;
+    margin: 50px auto;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+.secondBox{
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    right: 20px;
+    bottom: 50px;
+    background-color: #e8f0f0; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.header{
+    width: 520px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: sans-serif;  
+}
+
+.para{
+    width: 520px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.img-logo{
+    width: 480px;
+    display: block;
+    margin: 40px auto;
+    border-radius: 30px;
+}
+
+.logo-img{
+    width: 100px;
+    margin-top:  1px;
+}
+
+.img1{
+    margin: 0;
+}
+}
+
+@media (min-width: 751px) and (max-width: 850px){
+    .outerbox{
+    width: 720px;
+    height: 900px;
+    background-color: white;
+    margin: 50px auto;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+.secondBox{
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    right: 20px;
+    bottom: 50px;
+    background-color: #e8f0f0; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.header{
+    width: 680px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: sans-serif;  
+}
+
+.para{
+    width: 680px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.img-logo{
+    width: 650px;
+    display: block;
+    margin: 40px auto;
+    border-radius: 30px;
+}
+
+.logo-img{
+    width: 100px;
+    margin-top:  1px;
+}
+
+.img1{
+    margin: 0;
+}
+}
+
+@media (min-width: 851px) and (max-width: 940px){
+    .outerbox{
+    width: 820px;
+    height: 900px;
+    background-color: white;
+    margin: 50px auto;
+    border: none;
+    border-radius: 5px;
+    position: relative;
+    padding: 1px;
+    box-sizing: border-box;
+}
+
+.secondBox{
+    position: absolute;
+    top: 50px;
+    left: 20px;
+    right: 20px;
+    bottom: 50px;
+    background-color: #e8f0f0; 
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+
+.header{
+    width: 780px;
+    margin: 40px auto;
+    text-align: center;
+    font-family: sans-serif;  
+}
+
+.para{
+    width: 780px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.img-logo{
+    width: 750px;
+    display: block;
+    margin: 40px auto;
+    border-radius: 30px;
+}
+
+.logo-img{
+    width: 100px;
+    margin-top:  1px;
+}
+
+.img1{
+    margin: 0;
+}
+}
