@@ -1,0 +1,84 @@
+body{
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+:root{
+    --round: 10px;
+}
+
+.card{
+    width: 500px; 
+    border-radius: var(--round);
+    border: 1px solid black;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+/* .card-img{
+    width: 100%;
+    border-radius: var(--round);
+} */
+
+.card img{
+    width: 50%;
+    border-radius: var(--round);
+}
+
+/* .cardPara:nth-child(2){
+    font-size: 20px;
+    font-weight: bold;
+    color: red;
+
+} */
+
+.cardPara:nth-of-type(3) {
+    color: red;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.todo{
+    width: 300px;
+    background-color: pink;
+    border: 1px solid rgb(187, 156, 156);
+    border-radius: var(--round);
+    margin: 10px;
+    padding: 2px;
+    display: flex;
+    gap: 10px;
+}
+
+p{
+    color: red;
+}
+
+.todo-checkbox:checked + p{
+    text-decoration: line-through;
+    color: gray;
+    font-style: italic;
+}
+
+.parent{
+    width: 100vw;
+    margin: auto;
+    /* margin:10px auto; */
+    height: 100vh;
+    /* background-color: lightgray; */
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20%;
+    /* grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); */
+    gap: 10px;
+    grid-template-rows: 20%;
+    /* justify-content:start ; */
+    /* object-fit: contain; */
+    /* align-items: center; */
+}
+/* .child{
+   width: 100%;
+} */
+.child img{
+    width: 80%;
+    height: 100%;
+    border-radius: var(--round);
+}
