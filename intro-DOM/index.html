@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to DOM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    
+    <!-- bmi app -->
+     <div class="w-[400px] mx-auto mt-10 p-5 border border-gray-300 rounded-lg shadow-lg">
+        <h1 class="text-2xl font-bold mb-4 mx-auto text-center" id="result">📲📈</h1>
+        <h1 class="text-2xl font-bold mb-4">BMI Calculator</h1>
+        <p class="mb-4">Enter your weight and height to calculate your Body Mass Index (BMI).</p>
+       <div class="flex flex-col">
+         <input type ="number" id="weight" placeholder="Weight (kg)" class="border border-gray-300 rounded px-2 py-1 mb-4 w-[200px]">
+         <input type="number" id="height" placeholder="Height (mt)" class="border border-gray-300 rounded px-2 py-1 mb-4 w-[200px]">  
+       </div>
+        <button id="btn" onclick="calculateBMI()" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded">Calculate</button>
+     </div>
+
+    <script src="./app.js"></script>
+</body>
+</html>
+
+
